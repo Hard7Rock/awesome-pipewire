@@ -42,6 +42,7 @@ Pull requests on interesting tools/projects/resources are welcome. Additional in
 - [obs-pipewire-audio-capture](https://github.com/dimtpap/obs-pipewire-audio-capture) — Audio device and application capture for OBS Studio using PipeWire.
 - [pulsemeeter](https://github.com/theRealCarneiro/pulsemeeter) — A PulseAudio and PipeWire audio mixer inspired by Voicemeeter.
 - [PWAR](https://github.com/ripxorip/PWAR) — PipeWire ASIO Relay — a zero-drift, real-time audio bridge.
+- [ThrowBeam](https://github.com/juracm/throwbeam) — Wireless AirPlay 2 screen and lossless audio sender for Linux Wayland and PipeWire, using PipeWire DMA-BUF video capture and an isolated virtual sink for audio-only casting to Apple TV, HomePod, and AirPlay 2 speakers.
 
 ## Guides & Resources
 - [PipeWire-Guide](https://github.com/mikeroyal/PipeWire-Guide) — Learn about how PipeWire gives your Linux system a professional Audio/Video processing workflow.

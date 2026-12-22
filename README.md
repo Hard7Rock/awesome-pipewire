@@ -23,6 +23,7 @@ Pull requests on interesting tools/projects/resources are welcome. Additional in
 - [Helvum](https://gitlab.freedesktop.org/ryuukyu/helvum) — GTK-based patchbay for pipewire, inspired by the JACK tool catia.
 - [hyprpwcenter](https://github.com/hyprwm/hyprpwcenter) — A GUI PipeWire control center.
 - [PipeWireController](https://github.com/knightinfected/PipeWireController) — GTK4/libadwaita audio control center for PipeWire.
+- [PodStudio](https://github.com/aleixbertranandreu/podstudio) — Tray app for AirPods and Beats: battery, noise control, codec and microphone switching, and an equalizer that only affects the headphones.
 - [pw-viz](https://github.com/Ax9D/pw-viz) — PipeWire graph editor written in Rust.
 - [pwvucontrol](https://github.com/saivert/pwvucontrol) — PipeWire Volume Control.
 - [qpwgraph](https://github.com/rncbc/qpwgraph) — PipeWire Graph Qt GUI Interface.
